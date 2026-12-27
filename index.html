@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0f1a">
 <title>داشبورد رشد دیب دمینی 🥔</title>
-<meta name="description" content="داشبورد رشد اینستاگرام و یوتیوب دیب دمینی — فالوئر، ویو، عملکرد ویدیوها و صف انتشار">
+<meta name="description" content="داشبورد رشد اینستاگرام و یوتیوب دیب دمینی — فالوئر، ویو، اینفوگرافیک عملکرد و صف انتشار">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
 <style>
-:root{--bg:#0b0f1a;--card:#141b30;--card2:#1a2340;--line:#26335a;--txt:#f2f5ff;--mut:#97a6c9;--acc:#ffb020;--ig:#e1306c;--ig2:#f77737;--yt:#ff0033;--ok:#2ecc71;--r:20px}
+:root{--bg:#0b0f1a;--card:#141b30;--card2:#1a2340;--line:#26335a;--txt:#f2f5ff;--mut:#97a6c9;--acc:#ffb020;--ig:#e1306c;--ig2:#f77737;--yt:#ff0033;--ok:#2ecc71;--blue:#4da3ff;--r:20px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
 body{margin:0;color:var(--txt);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;line-height:1.9;
@@ -23,38 +23,63 @@ h1{font-size:1.45rem;margin:0;font-weight:800}
 .sub a{color:#8fc0ff;text-decoration:none;font-weight:600}
 .badge{background:rgba(26,35,64,.85);border:1px solid var(--line);border-radius:999px;padding:3px 14px;font-size:.8rem;color:var(--mut)}
 h2{font-size:1.08rem;margin:30px 2px 12px;font-weight:800;scroll-margin-top:16px}
-.hero{background:linear-gradient(150deg,rgba(225,48,108,.22),rgba(255,176,32,.12) 55%,var(--card));border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
-.hero .lbl{color:var(--mut);font-size:.88rem}
-.hero .num{font-size:2.6rem;font-weight:900;line-height:1.25;background:linear-gradient(90deg,#fff,#ffd98a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.bar{height:16px;background:rgba(6,9,18,.75);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:12px 0 8px}
+.panel{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:0 14px 34px rgba(0,0,0,.3)}
+.hero{background:linear-gradient(150deg,rgba(225,48,108,.22),rgba(255,176,32,.12) 55%,var(--card))}
+.lbl{color:var(--mut);font-size:.88rem}
+.bignum{font-size:2.6rem;font-weight:900;line-height:1.25;background:linear-gradient(90deg,#fff,#ffd98a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bar{height:16px;background:rgba(6,9,18,.75);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:12px 0 6px;position:relative}
 .bar>i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--ig),var(--ig2),var(--acc));transition:width 1.1s cubic-bezier(.22,1,.36,1)}
+.bar.yt>i{background:linear-gradient(90deg,var(--yt),var(--acc))}
+.bar.blue>i{background:linear-gradient(90deg,var(--blue),var(--ok))}
+.miles{display:flex;justify-content:space-between;color:var(--mut);font-size:.75rem;margin-top:2px}
 .hint{color:var(--mut);font-size:.88rem}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-@media(min-width:720px){.grid{grid-template-columns:repeat(4,1fr)}.hero .num{font-size:3.1rem}h1{font-size:1.8rem}}
-.card{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;min-height:96px}
-.card .lbl{color:var(--mut);font-size:.82rem}
-.card .num{font-size:1.55rem;font-weight:800;line-height:1.4;overflow-wrap:anywhere}
-.card .hint{font-size:.8rem}
+@media(min-width:720px){.grid{grid-template-columns:repeat(4,1fr)}.bignum{font-size:3.1rem}h1{font-size:1.8rem}}
+.card{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;min-height:92px}
+.card .lbl{font-size:.82rem}.card .num{font-size:1.5rem;font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+.card .delta{font-size:.8rem}.down{color:#ff8296}.up{color:var(--ok)}
 .note{color:var(--mut);font-size:.88rem;margin:10px 2px 0}
+.hbar{margin:12px 0}
+.hbar .row{display:flex;justify-content:space-between;gap:10px;font-size:.9rem}
+.hbar .row b{font-weight:800;white-space:nowrap}
+.hbar .track{height:12px;background:rgba(6,9,18,.75);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:3px}
+.hbar .fill{height:100%;width:0;border-radius:999px;transition:width 1s cubic-bezier(.22,1,.36,1)}
+.f-ig{background:linear-gradient(90deg,var(--ig),var(--ig2))}.f-acc{background:linear-gradient(90deg,var(--acc),#ffe08a)}
+.f-yt{background:linear-gradient(90deg,var(--yt),#ff7a59)}.f-blue{background:linear-gradient(90deg,var(--blue),#8fd0ff)}
+.f-ok{background:linear-gradient(90deg,var(--ok),#8af0b8)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.duo{grid-template-columns:1fr}}
+.donutwrap{display:flex;align-items:center;gap:16px}
+.donut{--p:0;width:118px;height:118px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;
+background:conic-gradient(var(--ig) calc(var(--p)*1%),rgba(255,255,255,.08) 0)}
+.donut.yt{background:conic-gradient(var(--yt) calc(var(--p)*1%),rgba(255,255,255,.08) 0)}
+.donut>div{width:84px;height:84px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center;font-weight:900;font-size:1.05rem;line-height:1.3}
+.legend{font-size:.88rem;color:var(--mut)}
+.legend b{color:var(--txt)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px}
 .list{display:grid;gap:10px}
 .post,.qitem{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
-.post a.title{color:var(--txt);text-decoration:none;font-weight:700;display:block;line-height:1.8}
-.post a.title:active{color:var(--acc)}
+.post a.title{color:var(--txt);text-decoration:none;font-weight:700;display:block}
 .meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:.85rem;margin-top:6px}
-.meta b{color:var(--txt);font-weight:700}
+.meta b{color:var(--txt)}
 .tag{display:inline-block;border-radius:999px;padding:0 12px;font-size:.78rem;font-weight:700;border:1px solid}
 .tag.ig{color:#ff8ab5;border-color:rgba(225,48,108,.55);background:rgba(225,48,108,.14)}
 .tag.yt{color:#ff8296;border-color:rgba(255,0,51,.5);background:rgba(255,0,51,.12)}
 .qitem .when{color:var(--acc);font-weight:700;font-size:.88rem}
 .qitem .cap{color:var(--mut);font-size:.86rem;margin-top:4px;overflow-wrap:anywhere}
+.phase{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.phase:last-child{border-bottom:0}
+.phase .n{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:900;background:linear-gradient(140deg,var(--ig),var(--acc));color:#14100a}
+.phase b{display:block}
+.phase span{color:var(--mut);font-size:.88rem}
 footer{color:var(--mut);font-size:.84rem;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
 nav{position:fixed;inset-inline:0;bottom:0;z-index:10;display:flex;justify-content:space-around;gap:2px;
 background:rgba(11,15,26,.88);backdrop-filter:blur(14px);border-top:1px solid var(--line);
-padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
-nav a{color:var(--mut);text-decoration:none;font-size:.78rem;font-weight:700;padding:6px 10px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+padding:8px 4px calc(8px + env(safe-area-inset-bottom))}
+nav a{color:var(--mut);text-decoration:none;font-size:.74rem;font-weight:700;padding:6px 8px;border-radius:999px;min-height:44px;display:flex;align-items:center}
 nav a:active{background:var(--card2);color:var(--txt)}
 @media(min-width:720px){nav{display:none}body{padding-bottom:24px}}
-@media(prefers-reduced-motion:reduce){.bar>i{transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.bar>i,.hbar .fill{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -68,19 +93,79 @@ nav a:active{background:var(--card2);color:var(--txt)}
 </header>
 
 <h2 id="goal">🎯 مسیر تا ۱۰۰ هزار فالوئر</h2>
-<div class="hero">
+<div class="panel hero">
   <div class="lbl">فالوئر اینستاگرام</div>
-  <div class="num" id="followers"></div>
+  <div class="bignum" id="followers"></div>
   <div class="bar"><i id="progress"></i></div>
-  <div class="hint" id="progressText"></div>
+  <div class="miles"><span>۰</span><span>۲۵k</span><span>۵۰k</span><span>۷۵k</span><span>۱۰۰k 🏆</span></div>
+  <div class="hint" id="progressText" style="margin-top:8px"></div>
 </div>
 
-<h2 id="ig">📸 اینستاگرام</h2>
+<h2 id="ig">📸 اینستاگرام — نمای کلی</h2>
 <div class="grid" id="igCards"></div>
+
+<h2>📊 اینفوگرافیک اینستاگرام</h2>
+<div class="duo">
+  <div class="panel">
+    <b>ویو در بازه‌های زمانی</b>
+    <div id="viewsBars"></div>
+    <div class="hint">پیج از ۱۹ اوت ۲۰۲۵ خوابیده بود؛ ری‌لانچ ۲۷ دسامبر ۲۰۲۶.</div>
+  </div>
+  <div class="panel">
+    <b>مخاطب ویوها (۹۰ روز)</b>
+    <div class="donutwrap" style="margin-top:12px">
+      <div class="donut" id="audDonut"><div id="audPct"></div></div>
+      <div class="legend">
+        <div><span class="dot" style="background:var(--ig)"></span>غیرفالوئر <b id="audNon"></b></div>
+        <div><span class="dot" style="background:rgba(255,255,255,.25)"></span>فالوئر <b id="audFol"></b></div>
+        <div style="margin-top:6px">یعنی محتوا به آدم‌های تازه می‌رسد؛ موتور رشد، <b>شیر</b> است.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="duo" style="margin-top:10px">
+  <div class="panel">
+    <b>قیف تبدیل (۹۰ روز)</b>
+    <div id="funnelBars"></div>
+    <div class="hint">گلوگاه رشد: تبدیل بازدید پروفایل به فالو.</div>
+  </div>
+  <div class="panel">
+    <b>نرخ شیر ویدیوها (شیر ÷ ویو)</b>
+    <div id="shareBars"></div>
+    <div class="hint">ویدیوهای وایرال نرخ شیر بالای ۶٪ داشتند.</div>
+  </div>
+</div>
+<div class="panel" style="margin-top:10px">
+  <b>مقایسهٔ ویوی ویدیوهای شاخص</b>
+  <div id="viralBars"></div>
+  <div class="hint">مقیاس میله‌ها جذر ویو است تا ویدیوهای کوچک هم دیده شوند؛ عدد واقعی کنار هر میله نوشته شده.</div>
+</div>
 <p class="note" id="igNote"></p>
 
-<h2 id="yt">▶️ یوتیوب</h2>
+<h2 id="yt">▶️ یوتیوب — مسیر درآمدزایی</h2>
 <div class="grid" id="ytCards"></div>
+<div class="duo" style="margin-top:10px">
+  <div class="panel">
+    <b>پیشرفت تا آستانهٔ YPP</b>
+    <div class="lbl" style="margin-top:10px">سابسکرایبر از ۱٬۰۰۰</div>
+    <div class="bar yt"><i id="subBar"></i></div>
+    <div class="hint" id="subText"></div>
+    <div class="lbl" style="margin-top:14px">ساعت تماشا از ۴٬۰۰۰ (یا ۱۰ میلیون ویوی Shorts در ۹۰ روز)</div>
+    <div class="bar yt"><i id="watchBar"></i></div>
+    <div class="hint" id="watchText"></div>
+    <div class="lbl" style="margin-top:14px">آرشیو منتشرشده در یوتیوب</div>
+    <div class="bar blue"><i id="archBar"></i></div>
+    <div class="hint" id="archText"></div>
+  </div>
+  <div class="panel">
+    <b>ویوی Shortهای منتشرشده</b>
+    <div id="ytBars"></div>
+    <div class="donutwrap" style="margin-top:14px">
+      <div class="donut yt" id="stayDonut"><div id="stayPct"></div></div>
+      <div class="legend"><b>ماندگاری تماشا</b> در ریلز آلرژی؛ یعنی چند درصد بیننده‌ها نرفتند و ماندند.</div>
+    </div>
+  </div>
+</div>
 <p class="note" id="ytNote"></p>
 
 <h2 id="posts-h">🎬 ویدیوهای منتشرشده</h2>
@@ -89,66 +174,122 @@ nav a:active{background:var(--card2);color:var(--txt)}
 <h2 id="queue-h">🗓️ صف انتشار</h2>
 <div class="list" id="queue"></div>
 
+<h2 id="plan">💰 پلن درآمدزایی</h2>
+<div class="panel">
+  <div class="phase"><div class="n">۱</div><div><b>رشد تا ۵۰k</b><span>انتشار روزانهٔ اینستا + ۳ Short در روز، مدیا کیت و آماده‌سازی تبلیغ بومی.</span></div></div>
+  <div class="phase"><div class="n">۲</div><div><b>۵۰k تا ۱۰۰k</b><span>تبلیغ بومی اینستاگرام (حداکثر ۲ در هفته، با برچسب شفاف) + رسیدن یوتیوب به آستانهٔ YPP.</span></div></div>
+  <div class="phase"><div class="n">۳</div><div><b>بعد از ۱۰۰k</b><span>درآمد یوتیوب از ترکیه (AdSense)، ویدیوهای بلند، عضویت و Supers + تبلیغ بومی بزرگ‌تر.</span></div></div>
+</div>
+
 <footer>آمار این داشبورد هر شب بعد از جمع‌آوری آمار روزانه به‌روز می‌شود. عددهایی که هنوز ثبت نشده‌اند با «هنوز ثبت نشده» مشخص شده‌اند و حدس زده نمی‌شوند.</footer>
 </div>
 <nav>
-  <a href="#goal">🎯 هدف</a><a href="#ig">📸 اینستا</a><a href="#yt">▶️ یوتیوب</a><a href="#posts-h">🎬 ویدیوها</a><a href="#queue-h">🗓️ صف</a>
+  <a href="#goal">🎯 هدف</a><a href="#ig">📸 اینستا</a><a href="#yt">▶️ یوتیوب</a><a href="#posts-h">🎬 ویدیوها</a><a href="#queue-h">🗓️ صف</a><a href="#plan">💰 پلن</a>
 </nav>
 <script>
 const DATA = {
-  "goal": 100000,
-  "updated": "2026-12-27",
-  "instagram": {"followers":16286,"following":163,"postsCount":190,"views30d":1479,"views90d":5054,"profileVisits90d":443,"nonFollowerPct":85.5,"note":"روز ری‌لانچ؛ پیج از ۱۹ اوت ۲۰۲۵ خوابیده بود. فالوئرها بیشتر حدود ظهر فعال‌اند."},
-  "youtube": {"subscribers":null,"postsCount":3,"note":"کانال تازه ساخته شده؛ ۲ Short از آرشیو + ریلز آلرژی منتشر شده و ۱۸۷ ویدیوی آرشیو در صف است (روزی ۲ تا)."},
+  "goal": 100000, "updated": "2026-12-27",
+  "instagram": {"followers":16283,"followersDelta":-4,"following":163,"postsCount":190,
+    "views7d":346,"views30d":1482,"views90d":5057,"viewers90d":2289,"interactions90d":199,
+    "engaged90d":132,"profileVisits90d":443,"nonFollowerPct":85.5,
+    "note":"روز ری‌لانچ؛ فالوئرها بیشتر حدود ساعت ۱۲ ظهر فعال‌اند، پس ریلز روزانه همان ساعت منتشر می‌شود."},
+  "youtube": {"subscribers":1,"subGoal":1000,"watchHours":2.5,"watchGoal":4000,"views48h":2081,
+    "postsCount":3,"archiveDone":2,"archiveTotal":189,"stayedPct":64.3,
+    "note":"کانال ۲۷ دسامبر ساخته شد؛ کشور کانال ترکیه و مسیر درآمدزایی YPP فعال است. روزی ۲ Short آرشیو + ریلز جدید همان روز."},
+  "shareRates": [
+    {"title":"وایرال «چیت گلم» (۲۷ مه ۲۰۲۵)","pct":7.0},
+    {"title":"جوک کیبورد (۱۸ اوت ۲۰۲۵)","pct":6.3},
+    {"title":"آخرین پست قبل از خواب پیج","pct":1.1},
+    {"title":"ریلز آلرژی — ری‌لانچ","pct":0.75}],
+  "viralViews": [
+    {"title":"وایرال «چیت گلم»","views":1576959},
+    {"title":"جوک کیبورد","views":74753},
+    {"title":"آخرین پست قبل از خواب پیج","views":14943},
+    {"title":"ریلز آلرژی — ری‌لانچ","views":1994}],
+  "ytShorts": [
+    {"title":"آلرژی (جدید)","views":1219},
+    {"title":"آرشیو شمارهٔ ۲","views":861},
+    {"title":"آرشیو شمارهٔ ۱","views":4}],
   "posts": [
-    {"platform":"instagram","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://www.instagram.com/reel/DhdXDsYiE8P/","date":"2026-12-27","views":294,"likes":6,"shares":0,"saves":0,"follows":0},
-    {"platform":"youtube","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://youtube.com/shorts/TSBwDGnd-E8","date":"2026-12-27","views":null,"likes":null,"shares":null,"saves":null,"follows":null},
-    {"platform":"youtube","title":"چرا غذا میخوریم سیر میشیم ولی سیر میخوریم غذا نمیشیم؟","url":"https://youtube.com/shorts/ArlFh1Zf9hY","date":"2026-12-27","views":null,"likes":null,"shares":null,"saves":null,"follows":null},
-    {"platform":"youtube","title":"Short آرشیو شمارهٔ ۲","url":"https://youtube.com/shorts/gR3KtQg60Ac","date":"2026-12-27","views":null,"likes":null,"shares":null,"saves":null,"follows":null}
-  ],
+    {"platform":"instagram","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://www.instagram.com/reel/DhdXDsYiE8P/","date":"2026-12-27","views":1994,"likes":19,"shares":15,"saves":6,"follows":0},
+    {"platform":"youtube","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://youtube.com/shorts/TSBwDGnd-E8","date":"2026-12-27","views":1219,"likes":4,"shares":0,"saves":null,"follows":0},
+    {"platform":"youtube","title":"Short آرشیو شمارهٔ ۲","url":"https://youtube.com/shorts/gR3KtQg60Ac","date":"2026-12-27","views":861,"likes":16,"shares":0,"saves":null,"follows":1},
+    {"platform":"youtube","title":"چرا غذا میخوریم سیر میشیم ولی سیر میخوریم غذا نمیشیم؟","url":"https://youtube.com/shorts/ArlFh1Zf9hY","date":"2026-12-27","views":4,"likes":0,"shares":0,"saves":null,"follows":0}],
   "queue": [
-    {"platform":"youtube","title":"آرشیو شمارهٔ ۳ — توی زنجان همه فمینیستن…","scheduledAt":"2026-12-28T09:00:00+03:30","caption":null},
+    {"platform":"youtube","title":"آرشیو شمارهٔ ۳","scheduledAt":"2026-12-28T09:00:00+03:30","caption":null},
     {"platform":"instagram","title":"نمکدون","scheduledAt":"2026-12-28T12:00:00+03:30","caption":"سر نمکدون سوراخه، ولی دلیلش اون چیزی نیست که تو فکر می‌کنی 👀🧂 تا آخر ببین، مغزت هنگ می‌کنه 😂 #جوک #خنده_دار #طنز #دیب_دمینی"},
-    {"platform":"youtube","title":"آرشیو شمارهٔ ۴ — توی آبادان برق بره…","scheduledAt":"2026-12-28T19:00:00+03:30","caption":null},
+    {"platform":"youtube","title":"آرشیو شمارهٔ ۴","scheduledAt":"2026-12-28T19:00:00+03:30","caption":null},
     {"platform":"instagram","title":"ماهی‌ها","scheduledAt":"2026-12-29T12:00:00+03:30","caption":"ماهی‌ها با هیچ‌کس دست نمیدن. هیچ‌کس. 🐟💀 میدونی چرا؟ بفرست برای اون رفیقت که همیشه دستش خیسه 😂 #جوک #خنده #میم #دیب_دمینی"},
     {"platform":"instagram","title":"فیل","scheduledAt":"2026-12-30T12:00:00+03:30","caption":"یه فیل رفت بالای درخت… و دیگه هیچ‌وقت مثل قبل نشد 🐘🌳💀 جوابش رو حدس بزن، بعد ویدیو رو ببین 😂 #جوک_شوهرعمه_ای #خنده #طنز #دیب_دمینی"},
     {"platform":"instagram","title":"سفره‌ماهی","scheduledAt":"2026-12-31T12:00:00+03:30","caption":"ماهی‌ها غذا خوردن، ولی یکی باید جمع کنه… کی؟ 🍽️🐟 آخر ویدیو معلوم میشه 😂 #جوک #خنده_دار #میم #دیب_دمینی"},
     {"platform":"instagram","title":"مارها","scheduledAt":"2027-01-01T12:00:00+03:30","caption":"مارها هیچ‌وقت مسافرت نمیرن. یه دلیل خیلی غم‌انگیز داره 🐍💀 ببین چیه 😂 #جوک #طنز #خنده #دیب_دمینی"},
     {"platform":"instagram","title":"خلال / سیب‌زمینی","scheduledAt":"2027-01-02T12:00:00+03:30","caption":"سیب‌زمینیا وقتی می‌خوان حلالیت بطلبن، یه جمله میگن که دلت می‌سوزه 🥔💀 تا آخر ببین 😂 #جوک #سیب_زمینی #خنده #دیب_دمینی"},
-    {"platform":"youtube","title":"۱۸۵ ویدیوی آرشیو دیگر — روزی ۲ Short (۹ صبح و ۷ شب) + ریلز جدید همان روز","scheduledAt":null,"caption":null}
-  ]
+    {"platform":"youtube","title":"۱۸۵ ویدیوی آرشیو دیگر — روزی ۲ Short + ریلز جدید همان روز","scheduledAt":null,"caption":null}]
 };
 const fa = n => n==null ? "هنوز ثبت نشده" : Number(n).toLocaleString("fa-IR");
+const fa1 = n => Number(n).toLocaleString("fa-IR",{maximumFractionDigits:1});
 const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const d = DATA, ig = d.instagram, yt = d.youtube;
-document.getElementById("updated").textContent = "آخرین به‌روزرسانی: " + d.updated;
-document.getElementById("followers").textContent = fa(ig.followers);
-const pct = ig.followers / d.goal * 100;
-requestAnimationFrame(()=>{document.getElementById("progress").style.width = pct.toFixed(2) + "%";});
-document.getElementById("progressText").textContent = pct.toLocaleString("fa-IR",{maximumFractionDigits:1}) + "٪ از مسیر ۱۰۰k — " + fa(d.goal - ig.followers) + " فالوئر تا هدف";
-const card = (lbl,num,hint="") => `<div class="card"><div class="lbl">${lbl}</div><div class="num">${num}</div>${hint?`<div class="hint">${hint}</div>`:""}</div>`;
-document.getElementById("igCards").innerHTML =
-  card("فالوئر",fa(ig.followers)) + card("فالوئینگ",fa(ig.following)) +
-  card("پست",fa(ig.postsCount)) + card("ویو ۳۰ روز",fa(ig.views30d)) +
-  card("ویو ۹۰ روز",fa(ig.views90d)) + card("بازدید پروفایل ۹۰ روز",fa(ig.profileVisits90d)) +
-  card("ویو از غیرفالوئر", ig.nonFollowerPct==null?"هنوز ثبت نشده":fa(ig.nonFollowerPct)+"٪");
-document.getElementById("igNote").textContent = ig.note || "";
-document.getElementById("ytCards").innerHTML =
-  card("سابسکرایبر",fa(yt.subscribers)) + card("Short منتشرشده",fa(yt.postsCount)) +
-  card("برنامه","روزی ۲ Short","۹ صبح و ۷ شب + ریلز جدید همان روز");
-document.getElementById("ytNote").textContent = yt.note || "";
-const tag = p => p==="instagram" ? '<span class="tag ig">اینستاگرام</span>' : '<span class="tag yt">یوتیوب</span>';
-const stat = (lbl,v) => `<span>${lbl} <b>${fa(v)}</b></span>`;
-document.getElementById("posts").innerHTML = d.posts.map(p =>
+const d=DATA, ig=d.instagram, yt=d.youtube;
+document.getElementById("updated").textContent="آخرین به‌روزرسانی: "+d.updated;
+document.getElementById("followers").textContent=fa(ig.followers);
+const pct=ig.followers/d.goal*100;
+const setW=(id,p)=>requestAnimationFrame(()=>{document.getElementById(id).style.width=Math.min(100,Math.max(0,p))+"%";});
+setW("progress",pct);
+document.getElementById("progressText").textContent=fa1(pct)+"٪ از مسیر ۱۰۰k — "+fa(d.goal-ig.followers)+" فالوئر تا هدف";
+const card=(lbl,num,extra="")=>`<div class="card"><div class="lbl">${lbl}</div><div class="num">${num}</div>${extra}</div>`;
+document.getElementById("igCards").innerHTML=
+  card("فالوئر",fa(ig.followers),`<div class="delta ${ig.followersDelta<0?"down":"up"}">${ig.followersDelta>0?"+":""}${fa(ig.followersDelta)} نسبت به صبح ری‌لانچ</div>`)+
+  card("فالوئینگ",fa(ig.following))+card("پست",fa(ig.postsCount))+
+  card("ویو ۳۰ روز",fa(ig.views30d))+card("ویو ۹۰ روز",fa(ig.views90d))+
+  card("بازدید پروفایل ۹۰ روز",fa(ig.profileVisits90d))+
+  card("تعامل ۹۰ روز",fa(ig.interactions90d))+card("حساب درگیر ۹۰ روز",fa(ig.engaged90d));
+const hbar=(title,val,max,cls,display)=>`<div class="hbar"><div class="row"><span>${esc(title)}</span><b>${display}</b></div><div class="track"><div class="fill ${cls}" data-w="${max?val/max*100:0}"></div></div></div>`;
+document.getElementById("viewsBars").innerHTML=
+  hbar("۷ روز اخیر",ig.views7d,ig.views90d,"f-acc",fa(ig.views7d))+
+  hbar("۳۰ روز اخیر",ig.views30d,ig.views90d,"f-ig",fa(ig.views30d))+
+  hbar("۹۰ روز اخیر",ig.views90d,ig.views90d,"f-blue",fa(ig.views90d));
+document.getElementById("audDonut").style.setProperty("--p",ig.nonFollowerPct);
+document.getElementById("audPct").textContent=fa1(ig.nonFollowerPct)+"٪";
+document.getElementById("audNon").textContent=fa1(ig.nonFollowerPct)+"٪";
+document.getElementById("audFol").textContent=fa1(100-ig.nonFollowerPct)+"٪";
+document.getElementById("funnelBars").innerHTML=
+  hbar("ویو",ig.views90d,ig.views90d,"f-blue",fa(ig.views90d))+
+  hbar("بینندهٔ یکتا",ig.viewers90d,ig.views90d,"f-acc",fa(ig.viewers90d))+
+  hbar("بازدید پروفایل",ig.profileVisits90d,ig.views90d,"f-ig",fa(ig.profileVisits90d))+
+  hbar("تعامل",ig.interactions90d,ig.views90d,"f-ok",fa(ig.interactions90d));
+document.getElementById("shareBars").innerHTML=d.shareRates.map(s=>
+  hbar(s.title,s.pct,8,s.pct>=6?"f-ok":s.pct>=1?"f-acc":"f-ig",fa1(s.pct)+"٪")).join("");
+const vmax=Math.sqrt(Math.max(...d.viralViews.map(v=>v.views)));
+document.getElementById("viralBars").innerHTML=d.viralViews.map(v=>
+  hbar(v.title,Math.sqrt(v.views),vmax,"f-ig",fa(v.views)+" ویو")).join("");
+document.getElementById("igNote").textContent=ig.note||"";
+document.getElementById("ytCards").innerHTML=
+  card("سابسکرایبر",fa(yt.subscribers))+card("Short منتشرشده",fa(yt.postsCount))+
+  card("ویو ۴۸ ساعت",fa(yt.views48h))+card("ساعت تماشا",fa1(yt.watchHours));
+setW("subBar",yt.subscribers/yt.subGoal*100);
+document.getElementById("subText").textContent=fa(yt.subscribers)+" از "+fa(yt.subGoal)+" سابسکرایبر";
+setW("watchBar",yt.watchHours/yt.watchGoal*100);
+document.getElementById("watchText").textContent=fa1(yt.watchHours)+" از "+fa(yt.watchGoal)+" ساعت";
+setW("archBar",yt.archiveDone/yt.archiveTotal*100);
+document.getElementById("archText").textContent=fa(yt.archiveDone)+" از "+fa(yt.archiveTotal)+" ویدیوی آرشیو منتشر شده";
+const ytmax=Math.max(...d.ytShorts.map(s=>s.views));
+document.getElementById("ytBars").innerHTML=d.ytShorts.map(s=>
+  hbar(s.title,s.views,ytmax,"f-yt",fa(s.views)+" ویو")).join("");
+document.getElementById("stayDonut").style.setProperty("--p",yt.stayedPct);
+document.getElementById("stayPct").textContent=fa1(yt.stayedPct)+"٪";
+document.getElementById("ytNote").textContent=yt.note||"";
+const tag=p=>p==="instagram"?'<span class="tag ig">اینستاگرام</span>':'<span class="tag yt">یوتیوب</span>';
+const stat=(lbl,v)=>v==null?"":`<span>${lbl} <b>${fa(v)}</b></span>`;
+document.getElementById("posts").innerHTML=d.posts.map(p=>
   `<article class="post"><a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
-   <div class="meta">${tag(p.platform)}<span dir="ltr">${esc(p.date)}</span>${stat("ویو",p.views)}${stat("لایک",p.likes)}${stat("شیر",p.shares)}${stat("سیو",p.saves)}${stat("فالو",p.follows)}</div></article>`).join("");
-const when = s => { if(!s) return "در صف"; const t=new Date(s);
-  return t.toLocaleDateString("fa-IR",{weekday:"long",day:"numeric",month:"long"}) + " · ساعت " +
-         t.toLocaleTimeString("fa-IR",{hour:"2-digit",minute:"2-digit"}); };
-document.getElementById("queue").innerHTML = d.queue.map(q =>
+   <div class="meta">${tag(p.platform)}<span dir="ltr">${esc(p.date)}</span>${stat("ویو",p.views)}${stat("لایک",p.likes)}${stat("شیر",p.shares)}${stat("سیو",p.saves)}${stat(p.platform==="youtube"?"ساب":"فالو",p.follows)}</div></article>`).join("");
+const when=s=>{if(!s)return"در صف";const t=new Date(s);
+  return t.toLocaleDateString("fa-IR",{weekday:"long",day:"numeric",month:"long"})+" · ساعت "+t.toLocaleTimeString("fa-IR",{hour:"2-digit",minute:"2-digit"});};
+document.getElementById("queue").innerHTML=d.queue.map(q=>
   `<article class="qitem"><div>${tag(q.platform)} <b>${esc(q.title)}</b></div>
    <div class="when">${when(q.scheduledAt)}</div>
    ${q.caption?`<div class="cap">${esc(q.caption)}</div>`:""}</article>`).join("");
+requestAnimationFrame(()=>document.querySelectorAll(".fill").forEach(el=>el.style.width=el.dataset.w+"%"));
 </script>
 </body>
 </html>
