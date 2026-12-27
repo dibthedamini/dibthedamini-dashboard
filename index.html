@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>داشبورد رشد دیب دمینی 🥔</title>
+<meta name="description" content="داشبورد رشد اینستاگرام و یوتیوب دیب دمینی — فالوئر، ویو، عملکرد ویدیوها و صف انتشار">
+<style>
+:root{--bg:#0b0f1a;--card:#131a2c;--card2:#182238;--line:#24304d;--txt:#eef2fb;--mut:#93a2c4;--acc:#ffb020;--ig:#e1306c;--yt:#ff0033;--ok:#2ecc71}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#1d2a4d 0,var(--bg) 60%);color:var(--txt);font-family:Tahoma,"Segoe UI",system-ui,sans-serif;line-height:1.8}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:8px}
+h1{font-size:1.7rem;margin:0}.sub{color:var(--mut);margin:0}
+.badge{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--mut)}
+h2{font-size:1.15rem;margin:28px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:18px}
+.card .lbl{color:var(--mut);font-size:.85rem}.card .num{font-size:1.9rem;font-weight:700;line-height:1.3}
+.card .hint{color:var(--mut);font-size:.85rem}
+.bar{height:14px;background:#0a0e18;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:10px 0 6px}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--ig),var(--acc));border-radius:999px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93rem}
+th{color:var(--mut);font-weight:600;background:var(--card2)}tr:last-child td{border-bottom:0}
+a{color:#7db4ff;text-decoration:none}a:hover{text-decoration:underline}
+.tag{display:inline-block;border-radius:999px;padding:0 10px;font-size:.78rem;border:1px solid var(--line)}
+.tag.ig{color:#ff7aa8}.tag.yt{color:#ff6b81}
+.cap{color:var(--mut);font-size:.85rem}
+footer{color:var(--mut);font-size:.85rem;margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:640px){th:nth-child(3),td:nth-child(3){display:none}.card .num{font-size:1.55rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>🥔 داشبورد رشد دیب دمینی</h1>
+    <p class="sub">اینستاگرام <a href="https://www.instagram.com/dibthedamini/" dir="ltr">@dibthedamini</a> · یوتیوب <a href="https://www.youtube.com/@DibTheDamini" dir="ltr">@DibTheDamini</a></p>
+  </div>
+  <span class="badge" id="updated"></span>
+</header>
+
+<h2>🎯 مسیر تا ۱۰۰ هزار فالوئر</h2>
+<div class="card">
+  <div class="lbl">فالوئر اینستاگرام</div>
+  <div class="num" id="followers"></div>
+  <div class="bar"><i id="progress"></i></div>
+  <div class="hint" id="progressText"></div>
+</div>
+
+<h2>📸 اینستاگرام</h2>
+<div class="grid" id="igCards"></div>
+<p class="cap" id="igNote"></p>
+
+<h2>▶️ یوتیوب</h2>
+<div class="grid" id="ytCards"></div>
+<p class="cap" id="ytNote"></p>
+
+<h2>🎬 ویدیوهای منتشرشده</h2>
+<table><thead><tr><th>ویدیو</th><th>پلتفرم</th><th>تاریخ</th><th>ویو</th><th>لایک</th><th>شیر</th><th>سیو</th><th>فالو</th></tr></thead><tbody id="posts"></tbody></table>
+
+<h2>🗓️ صف انتشار</h2>
+<table><thead><tr><th>عنوان</th><th>پلتفرم</th><th>زمان انتشار</th><th>کپشن</th></tr></thead><tbody id="queue"></tbody></table>
+
+<footer>آمار این داشبورد هر شب بعد از جمع‌آوری آمار روزانه به‌روز می‌شود. عددهایی که هنوز ثبت نشده‌اند با «هنوز ثبت نشده» مشخص شده‌اند و حدس زده نمی‌شوند.</footer>
+</div>
+<script>
+const DATA = {
+  "goal": 100000,
+  "updated": "2026-12-27",
+  "instagram": {"followers":16286,"following":163,"postsCount":190,"views30d":1479,"views90d":5054,"profileVisits90d":443,"nonFollowerPct":85.5,"note":"روز ری‌لانچ؛ پیج از ۱۹ اوت ۲۰۲۵ خوابیده بود. فالوئرها بیشتر حدود ظهر فعال‌اند."},
+  "youtube": {"subscribers":null,"postsCount":3,"note":"کانال تازه ساخته شده؛ ۲ Short از آرشیو + ریلز آلرژی منتشر شده و ۱۸۷ ویدیوی آرشیو در صف است (روزی ۲ تا)."},
+  "posts": [
+    {"platform":"instagram","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://www.instagram.com/reel/DhdXDsYiE8P/","date":"2026-12-27","views":294,"likes":6,"shares":0,"saves":0,"follows":0},
+    {"platform":"youtube","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://youtube.com/shorts/TSBwDGnd-E8","date":"2026-12-27","views":null,"likes":null,"shares":null,"saves":null,"follows":null},
+    {"platform":"youtube","title":"چرا غذا میخوریم سیر میشیم ولی سیر میخوریم غذا نمیشیم؟","url":"https://youtube.com/shorts/ArlFh1Zf9hY","date":"2026-12-27","views":null,"likes":null,"shares":null,"saves":null,"follows":null},
+    {"platform":"youtube","title":"Short آرشیو شمارهٔ ۲","url":"https://youtube.com/shorts/gR3KtQg60Ac","date":"2026-12-27","views":null,"likes":null,"shares":null,"saves":null,"follows":null}
+  ],
+  "queue": [
+    {"platform":"youtube","title":"آرشیو شمارهٔ ۳ — توی زنجان همه فمینیستن…","scheduledAt":"2026-12-28T09:00:00+03:30","caption":null},
+    {"platform":"instagram","title":"نمکدون","scheduledAt":"2026-12-28T12:00:00+03:30","caption":"سر نمکدون سوراخه، ولی دلیلش اون چیزی نیست که تو فکر می‌کنی 👀🧂 تا آخر ببین، مغزت هنگ می‌کنه 😂 #جوک #خنده_دار #طنز #دیب_دمینی"},
+    {"platform":"youtube","title":"آرشیو شمارهٔ ۴ — توی آبادان برق بره…","scheduledAt":"2026-12-28T19:00:00+03:30","caption":null},
+    {"platform":"instagram","title":"ماهی‌ها","scheduledAt":"2026-12-29T12:00:00+03:30","caption":"ماهی‌ها با هیچ‌کس دست نمیدن. هیچ‌کس. 🐟💀 میدونی چرا؟ بفرست برای اون رفیقت که همیشه دستش خیسه 😂 #جوک #خنده #میم #دیب_دمینی"},
+    {"platform":"instagram","title":"فیل","scheduledAt":"2026-12-30T12:00:00+03:30","caption":"یه فیل رفت بالای درخت… و دیگه هیچ‌وقت مثل قبل نشد 🐘🌳💀 جوابش رو حدس بزن، بعد ویدیو رو ببین 😂 #جوک_شوهرعمه_ای #خنده #طنز #دیب_دمینی"},
+    {"platform":"instagram","title":"سفره‌ماهی","scheduledAt":"2026-12-31T12:00:00+03:30","caption":"ماهی‌ها غذا خوردن، ولی یکی باید جمع کنه… کی؟ 🍽️🐟 آخر ویدیو معلوم میشه 😂 #جوک #خنده_دار #میم #دیب_دمینی"},
+    {"platform":"instagram","title":"مارها","scheduledAt":"2027-01-01T12:00:00+03:30","caption":"مارها هیچ‌وقت مسافرت نمیرن. یه دلیل خیلی غم‌انگیز داره 🐍💀 ببین چیه 😂 #جوک #طنز #خنده #دیب_دمینی"},
+    {"platform":"instagram","title":"خلال / سیب‌زمینی","scheduledAt":"2027-01-02T12:00:00+03:30","caption":"سیب‌زمینیا وقتی می‌خوان حلالیت بطلبن، یه جمله میگن که دلت می‌سوزه 🥔💀 تا آخر ببین 😂 #جوک #سیب_زمینی #خنده #دیب_دمینی"},
+    {"platform":"youtube","title":"۱۸۵ ویدیوی آرشیو دیگر — روزی ۲ Short (۹ صبح و ۷ شب) + ریلز جدید همان روز","scheduledAt":null,"caption":null}
+  ]
+};
+const fa = n => n==null ? "هنوز ثبت نشده" : Number(n).toLocaleString("fa-IR");
+const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const d = DATA, ig = d.instagram, yt = d.youtube;
+document.getElementById("updated").textContent = "آخرین به‌روزرسانی: " + d.updated;
+document.getElementById("followers").textContent = fa(ig.followers);
+const pct = ig.followers / d.goal * 100;
+document.getElementById("progress").style.width = pct.toFixed(2) + "%";
+document.getElementById("progressText").textContent = pct.toLocaleString("fa-IR",{maximumFractionDigits:1}) + "٪ از مسیر ۱۰۰k — " + fa(d.goal - ig.followers) + " فالوئر تا هدف";
+const card = (lbl,num,hint="") => `<div class="card"><div class="lbl">${lbl}</div><div class="num">${num}</div>${hint?`<div class="hint">${hint}</div>`:""}</div>`;
+document.getElementById("igCards").innerHTML =
+  card("فالوئر",fa(ig.followers)) + card("فالوئینگ",fa(ig.following)) +
+  card("پست",fa(ig.postsCount)) + card("ویو ۳۰ روز",fa(ig.views30d)) +
+  card("ویو ۹۰ روز",fa(ig.views90d)) + card("بازدید پروفایل ۹۰ روز",fa(ig.profileVisits90d)) +
+  card("ویو از غیرفالوئر", ig.nonFollowerPct==null?"هنوز ثبت نشده":fa(ig.nonFollowerPct)+"٪");
+document.getElementById("igNote").textContent = ig.note || "";
+document.getElementById("ytCards").innerHTML =
+  card("سابسکرایبر",fa(yt.subscribers)) + card("Short منتشرشده",fa(yt.postsCount)) +
+  card("برنامه","روزی ۲ Short آرشیو","۹ صبح و ۷ شب + ریلز جدید همان روز");
+document.getElementById("ytNote").textContent = yt.note || "";
+const tag = p => p==="instagram" ? '<span class="tag ig">اینستاگرام</span>' : '<span class="tag yt">یوتیوب</span>';
+document.getElementById("posts").innerHTML = d.posts.map(p =>
+  `<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></td><td>${tag(p.platform)}</td><td dir="ltr">${esc(p.date)}</td><td>${fa(p.views)}</td><td>${fa(p.likes)}</td><td>${fa(p.shares)}</td><td>${fa(p.saves)}</td><td>${fa(p.follows)}</td></tr>`).join("");
+document.getElementById("queue").innerHTML = d.queue.map(q =>
+  `<tr><td>${esc(q.title)}</td><td>${tag(q.platform)}</td><td>${q.scheduledAt?esc(q.scheduledAt.replace("T"," ").slice(0,16)):"در صف"}</td><td class="cap">${esc(q.caption||"—")}</td></tr>`).join("");
+</script>
+</body>
+</html>
