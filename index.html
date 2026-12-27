@@ -2,32 +2,59 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f1a">
 <title>داشبورد رشد دیب دمینی 🥔</title>
 <meta name="description" content="داشبورد رشد اینستاگرام و یوتیوب دیب دمینی — فالوئر، ویو، عملکرد ویدیوها و صف انتشار">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
 <style>
-:root{--bg:#0b0f1a;--card:#131a2c;--card2:#182238;--line:#24304d;--txt:#eef2fb;--mut:#93a2c4;--acc:#ffb020;--ig:#e1306c;--yt:#ff0033;--ok:#2ecc71}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#1d2a4d 0,var(--bg) 60%);color:var(--txt);font-family:Tahoma,"Segoe UI",system-ui,sans-serif;line-height:1.8}
-.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 48px}
-header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:8px}
-h1{font-size:1.7rem;margin:0}.sub{color:var(--mut);margin:0}
-.badge{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--mut)}
-h2{font-size:1.15rem;margin:28px 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:18px}
-.card .lbl{color:var(--mut);font-size:.85rem}.card .num{font-size:1.9rem;font-weight:700;line-height:1.3}
-.card .hint{color:var(--mut);font-size:.85rem}
-.bar{height:14px;background:#0a0e18;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:10px 0 6px}
-.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--ig),var(--acc));border-radius:999px}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93rem}
-th{color:var(--mut);font-weight:600;background:var(--card2)}tr:last-child td{border-bottom:0}
-a{color:#7db4ff;text-decoration:none}a:hover{text-decoration:underline}
-.tag{display:inline-block;border-radius:999px;padding:0 10px;font-size:.78rem;border:1px solid var(--line)}
-.tag.ig{color:#ff7aa8}.tag.yt{color:#ff6b81}
-.cap{color:var(--mut);font-size:.85rem}
-footer{color:var(--mut);font-size:.85rem;margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
-@media(max-width:640px){th:nth-child(3),td:nth-child(3){display:none}.card .num{font-size:1.55rem}}
+:root{--bg:#0b0f1a;--card:#141b30;--card2:#1a2340;--line:#26335a;--txt:#f2f5ff;--mut:#97a6c9;--acc:#ffb020;--ig:#e1306c;--ig2:#f77737;--yt:#ff0033;--ok:#2ecc71;--r:20px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--txt);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;line-height:1.9;
+background:radial-gradient(700px 420px at 85% -5%,rgba(225,48,108,.28),transparent 60%),
+radial-gradient(700px 420px at 10% 0%,rgba(255,176,32,.16),transparent 55%),var(--bg);
+background-attachment:fixed;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+.wrap{max-width:920px;margin:0 auto;padding:18px 14px 24px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+h1{font-size:1.45rem;margin:0;font-weight:800}
+.sub{color:var(--mut);margin:2px 0 0;font-size:.92rem}
+.sub a{color:#8fc0ff;text-decoration:none;font-weight:600}
+.badge{background:rgba(26,35,64,.85);border:1px solid var(--line);border-radius:999px;padding:3px 14px;font-size:.8rem;color:var(--mut)}
+h2{font-size:1.08rem;margin:30px 2px 12px;font-weight:800;scroll-margin-top:16px}
+.hero{background:linear-gradient(150deg,rgba(225,48,108,.22),rgba(255,176,32,.12) 55%,var(--card));border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.hero .lbl{color:var(--mut);font-size:.88rem}
+.hero .num{font-size:2.6rem;font-weight:900;line-height:1.25;background:linear-gradient(90deg,#fff,#ffd98a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bar{height:16px;background:rgba(6,9,18,.75);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:12px 0 8px}
+.bar>i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--ig),var(--ig2),var(--acc));transition:width 1.1s cubic-bezier(.22,1,.36,1)}
+.hint{color:var(--mut);font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(4,1fr)}.hero .num{font-size:3.1rem}h1{font-size:1.8rem}}
+.card{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;min-height:96px}
+.card .lbl{color:var(--mut);font-size:.82rem}
+.card .num{font-size:1.55rem;font-weight:800;line-height:1.4;overflow-wrap:anywhere}
+.card .hint{font-size:.8rem}
+.note{color:var(--mut);font-size:.88rem;margin:10px 2px 0}
+.list{display:grid;gap:10px}
+.post,.qitem{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.post a.title{color:var(--txt);text-decoration:none;font-weight:700;display:block;line-height:1.8}
+.post a.title:active{color:var(--acc)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:.85rem;margin-top:6px}
+.meta b{color:var(--txt);font-weight:700}
+.tag{display:inline-block;border-radius:999px;padding:0 12px;font-size:.78rem;font-weight:700;border:1px solid}
+.tag.ig{color:#ff8ab5;border-color:rgba(225,48,108,.55);background:rgba(225,48,108,.14)}
+.tag.yt{color:#ff8296;border-color:rgba(255,0,51,.5);background:rgba(255,0,51,.12)}
+.qitem .when{color:var(--acc);font-weight:700;font-size:.88rem}
+.qitem .cap{color:var(--mut);font-size:.86rem;margin-top:4px;overflow-wrap:anywhere}
+footer{color:var(--mut);font-size:.84rem;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+nav{position:fixed;inset-inline:0;bottom:0;z-index:10;display:flex;justify-content:space-around;gap:2px;
+background:rgba(11,15,26,.88);backdrop-filter:blur(14px);border-top:1px solid var(--line);
+padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+nav a{color:var(--mut);text-decoration:none;font-size:.78rem;font-weight:700;padding:6px 10px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav a:active{background:var(--card2);color:var(--txt)}
+@media(min-width:720px){nav{display:none}body{padding-bottom:24px}}
+@media(prefers-reduced-motion:reduce){.bar>i{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -40,30 +67,33 @@ footer{color:var(--mut);font-size:.85rem;margin-top:36px;border-top:1px solid va
   <span class="badge" id="updated"></span>
 </header>
 
-<h2>🎯 مسیر تا ۱۰۰ هزار فالوئر</h2>
-<div class="card">
+<h2 id="goal">🎯 مسیر تا ۱۰۰ هزار فالوئر</h2>
+<div class="hero">
   <div class="lbl">فالوئر اینستاگرام</div>
   <div class="num" id="followers"></div>
   <div class="bar"><i id="progress"></i></div>
   <div class="hint" id="progressText"></div>
 </div>
 
-<h2>📸 اینستاگرام</h2>
+<h2 id="ig">📸 اینستاگرام</h2>
 <div class="grid" id="igCards"></div>
-<p class="cap" id="igNote"></p>
+<p class="note" id="igNote"></p>
 
-<h2>▶️ یوتیوب</h2>
+<h2 id="yt">▶️ یوتیوب</h2>
 <div class="grid" id="ytCards"></div>
-<p class="cap" id="ytNote"></p>
+<p class="note" id="ytNote"></p>
 
-<h2>🎬 ویدیوهای منتشرشده</h2>
-<table><thead><tr><th>ویدیو</th><th>پلتفرم</th><th>تاریخ</th><th>ویو</th><th>لایک</th><th>شیر</th><th>سیو</th><th>فالو</th></tr></thead><tbody id="posts"></tbody></table>
+<h2 id="posts-h">🎬 ویدیوهای منتشرشده</h2>
+<div class="list" id="posts"></div>
 
-<h2>🗓️ صف انتشار</h2>
-<table><thead><tr><th>عنوان</th><th>پلتفرم</th><th>زمان انتشار</th><th>کپشن</th></tr></thead><tbody id="queue"></tbody></table>
+<h2 id="queue-h">🗓️ صف انتشار</h2>
+<div class="list" id="queue"></div>
 
 <footer>آمار این داشبورد هر شب بعد از جمع‌آوری آمار روزانه به‌روز می‌شود. عددهایی که هنوز ثبت نشده‌اند با «هنوز ثبت نشده» مشخص شده‌اند و حدس زده نمی‌شوند.</footer>
 </div>
+<nav>
+  <a href="#goal">🎯 هدف</a><a href="#ig">📸 اینستا</a><a href="#yt">▶️ یوتیوب</a><a href="#posts-h">🎬 ویدیوها</a><a href="#queue-h">🗓️ صف</a>
+</nav>
 <script>
 const DATA = {
   "goal": 100000,
@@ -94,7 +124,7 @@ const d = DATA, ig = d.instagram, yt = d.youtube;
 document.getElementById("updated").textContent = "آخرین به‌روزرسانی: " + d.updated;
 document.getElementById("followers").textContent = fa(ig.followers);
 const pct = ig.followers / d.goal * 100;
-document.getElementById("progress").style.width = pct.toFixed(2) + "%";
+requestAnimationFrame(()=>{document.getElementById("progress").style.width = pct.toFixed(2) + "%";});
 document.getElementById("progressText").textContent = pct.toLocaleString("fa-IR",{maximumFractionDigits:1}) + "٪ از مسیر ۱۰۰k — " + fa(d.goal - ig.followers) + " فالوئر تا هدف";
 const card = (lbl,num,hint="") => `<div class="card"><div class="lbl">${lbl}</div><div class="num">${num}</div>${hint?`<div class="hint">${hint}</div>`:""}</div>`;
 document.getElementById("igCards").innerHTML =
@@ -105,13 +135,20 @@ document.getElementById("igCards").innerHTML =
 document.getElementById("igNote").textContent = ig.note || "";
 document.getElementById("ytCards").innerHTML =
   card("سابسکرایبر",fa(yt.subscribers)) + card("Short منتشرشده",fa(yt.postsCount)) +
-  card("برنامه","روزی ۲ Short آرشیو","۹ صبح و ۷ شب + ریلز جدید همان روز");
+  card("برنامه","روزی ۲ Short","۹ صبح و ۷ شب + ریلز جدید همان روز");
 document.getElementById("ytNote").textContent = yt.note || "";
 const tag = p => p==="instagram" ? '<span class="tag ig">اینستاگرام</span>' : '<span class="tag yt">یوتیوب</span>';
+const stat = (lbl,v) => `<span>${lbl} <b>${fa(v)}</b></span>`;
 document.getElementById("posts").innerHTML = d.posts.map(p =>
-  `<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></td><td>${tag(p.platform)}</td><td dir="ltr">${esc(p.date)}</td><td>${fa(p.views)}</td><td>${fa(p.likes)}</td><td>${fa(p.shares)}</td><td>${fa(p.saves)}</td><td>${fa(p.follows)}</td></tr>`).join("");
+  `<article class="post"><a class="title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+   <div class="meta">${tag(p.platform)}<span dir="ltr">${esc(p.date)}</span>${stat("ویو",p.views)}${stat("لایک",p.likes)}${stat("شیر",p.shares)}${stat("سیو",p.saves)}${stat("فالو",p.follows)}</div></article>`).join("");
+const when = s => { if(!s) return "در صف"; const t=new Date(s);
+  return t.toLocaleDateString("fa-IR",{weekday:"long",day:"numeric",month:"long"}) + " · ساعت " +
+         t.toLocaleTimeString("fa-IR",{hour:"2-digit",minute:"2-digit"}); };
 document.getElementById("queue").innerHTML = d.queue.map(q =>
-  `<tr><td>${esc(q.title)}</td><td>${tag(q.platform)}</td><td>${q.scheduledAt?esc(q.scheduledAt.replace("T"," ").slice(0,16)):"در صف"}</td><td class="cap">${esc(q.caption||"—")}</td></tr>`).join("");
+  `<article class="qitem"><div>${tag(q.platform)} <b>${esc(q.title)}</b></div>
+   <div class="when">${when(q.scheduledAt)}</div>
+   ${q.caption?`<div class="cap">${esc(q.caption)}</div>`:""}</article>`).join("");
 </script>
 </body>
 </html>
