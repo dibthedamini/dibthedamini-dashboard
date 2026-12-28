@@ -188,43 +188,245 @@ nav a:active{background:var(--card2);color:var(--txt)}
 </nav>
 <script>
 const DATA = {
-  "goal": 100000, "updated": "2026-12-27",
-  "instagram": {"followers":16283,"followersDelta":-4,"following":163,"postsCount":190,
-    "views7d":346,"views30d":1482,"views90d":5057,"viewers90d":2289,"interactions90d":199,
-    "engaged90d":132,"profileVisits90d":443,"nonFollowerPct":85.5,
-    "note":"روز ری‌لانچ؛ فالوئرها بیشتر حدود ساعت ۱۲ ظهر فعال‌اند، پس ریلز روزانه همان ساعت منتشر می‌شود."},
-  "youtube": {"subscribers":1,"subGoal":1000,"watchHours":2.5,"watchGoal":4000,"views48h":2081,
-    "postsCount":3,"archiveDone":2,"archiveTotal":189,"stayedPct":64.3,
-    "note":"کانال ۲۷ دسامبر ساخته شد؛ کشور کانال ترکیه و مسیر درآمدزایی YPP فعال است. روزی ۲ Short آرشیو + ریلز جدید همان روز."},
+  "goal": 100000,
+  "updated": "2026-12-28",
+  "instagram": {
+    "followers": 16271,
+    "followersDelta": -16,
+    "following": 164,
+    "postsCount": 191,
+    "views7d": 331,
+    "views30d": 1408,
+    "views90d": 5057,
+    "viewers90d": 2289,
+    "interactions90d": 199,
+    "engaged90d": 132,
+    "profileVisits90d": 443,
+    "nonFollowerPct": 85.5,
+    "note": "۲۸ دسامبر: فالوئر ۱۶٬۲۷۱ (۱۲- نسبت به دیشب). ریلز آلرژی ۶٬۰۱۴ ویو و ۱۰۶ شیر (نرخ شیر ۱٫۸٪)، نمکدون ۲٬۷۴۲ ویو و ۲۹ شیر (۱٫۱٪)؛ فالو از هر دو ریلز هنوز صفر است. آمار ۹۰ روزه مربوط به ۲۷ دسامبر است؛ ویوی سطح حساب اینستا با ویوی ریلزها اختلاف دارد و همان‌طور که نمایش داده شد ثبت شده."
+  },
+  "youtube": {
+    "subscribers": 2,
+    "subGoal": 1000,
+    "watchHours": 5.4,
+    "watchGoal": 4000,
+    "views48h": 6894,
+    "postsCount": 6,
+    "archiveDone": 4,
+    "archiveTotal": 189,
+    "stayedPct": 39.0,
+    "note": "۲۸ دسامبر: ۲ سابسکرایبر، ۶٬۸۹۴ ویو در ۴۸ ساعت، ۶ Short منتشرشده (امروز ۳ تا: آرشیو ۴ و ۵ + نمکدون). هیچ استرایک، اخطار یا Copyright Claim نیست. کشور کانال ترکیه و مسیر YPP فعال است."
+  },
   "shareRates": [
-    {"title":"وایرال «چیت گلم» (۲۷ مه ۲۰۲۵)","pct":7.0},
-    {"title":"جوک کیبورد (۱۸ اوت ۲۰۲۵)","pct":6.3},
-    {"title":"آخرین پست قبل از خواب پیج","pct":1.1},
-    {"title":"ریلز آلرژی — ری‌لانچ","pct":0.75}],
+    {
+      "title": "وایرال «چیت گلم» (۲۷ مه ۲۰۲۵)",
+      "pct": 7.0
+    },
+    {
+      "title": "جوک کیبورد (۱۸ اوت ۲۰۲۵)",
+      "pct": 6.3
+    },
+    {
+      "title": "ریلز آلرژی — ری‌لانچ",
+      "pct": 1.8
+    },
+    {
+      "title": "ریلز نمکدون",
+      "pct": 1.1
+    },
+    {
+      "title": "آخرین پست قبل از خواب پیج",
+      "pct": 1.1
+    }
+  ],
   "viralViews": [
-    {"title":"وایرال «چیت گلم»","views":1576959},
-    {"title":"جوک کیبورد","views":74753},
-    {"title":"آخرین پست قبل از خواب پیج","views":14943},
-    {"title":"ریلز آلرژی — ری‌لانچ","views":1994}],
+    {
+      "title": "وایرال «چیت گلم»",
+      "views": 1576959
+    },
+    {
+      "title": "جوک کیبورد",
+      "views": 74753
+    },
+    {
+      "title": "آخرین پست قبل از خواب پیج",
+      "views": 14943
+    },
+    {
+      "title": "ریلز آلرژی — ری‌لانچ",
+      "views": 6014
+    },
+    {
+      "title": "ریلز نمکدون",
+      "views": 2742
+    }
+  ],
   "ytShorts": [
-    {"title":"آلرژی (جدید)","views":1219},
-    {"title":"آرشیو شمارهٔ ۲","views":861},
-    {"title":"آرشیو شمارهٔ ۱","views":4}],
+    {
+      "title": "آلرژی (جدید)",
+      "views": 2740
+    },
+    {
+      "title": "نمکدون (جدید)",
+      "views": 1499
+    },
+    {
+      "title": "آرشیو شمارهٔ ۲",
+      "views": 1501
+    },
+    {
+      "title": "آرشیو شمارهٔ ۴ — آبادان",
+      "views": 948
+    },
+    {
+      "title": "آرشیو شمارهٔ ۱",
+      "views": 8
+    },
+    {
+      "title": "آرشیو شمارهٔ ۵ — قائم‌شهر",
+      "views": 2
+    }
+  ],
   "posts": [
-    {"platform":"instagram","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://www.instagram.com/reel/DhdXDsYiE8P/","date":"2026-12-27","views":1994,"likes":19,"shares":15,"saves":6,"follows":0},
-    {"platform":"youtube","title":"آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!","url":"https://youtube.com/shorts/TSBwDGnd-E8","date":"2026-12-27","views":1219,"likes":4,"shares":0,"saves":null,"follows":0},
-    {"platform":"youtube","title":"Short آرشیو شمارهٔ ۲","url":"https://youtube.com/shorts/gR3KtQg60Ac","date":"2026-12-27","views":861,"likes":16,"shares":0,"saves":null,"follows":1},
-    {"platform":"youtube","title":"چرا غذا میخوریم سیر میشیم ولی سیر میخوریم غذا نمیشیم؟","url":"https://youtube.com/shorts/ArlFh1Zf9hY","date":"2026-12-27","views":4,"likes":0,"shares":0,"saves":null,"follows":0}],
+    {
+      "platform": "instagram",
+      "title": "نمکدون — میدونی چرا سر نمکدون سوراخ داره؟",
+      "url": "https://www.instagram.com/reel/DhfGD74iRxQ/",
+      "date": "2026-12-28",
+      "views": 2742,
+      "likes": 36,
+      "shares": 29,
+      "saves": 6,
+      "follows": 0
+    },
+    {
+      "platform": "youtube",
+      "title": "نمکدون — میدونی چرا سر نمکدون سوراخ داره؟",
+      "url": "https://youtube.com/shorts/5YdNjzo7oZU",
+      "date": "2026-12-28",
+      "views": 1499,
+      "likes": 10,
+      "shares": 0,
+      "saves": null,
+      "follows": 0
+    },
+    {
+      "platform": "youtube",
+      "title": "آرشیو شمارهٔ ۵ — تو قائم‌شهر همیشه ضلع مقابل، وتره",
+      "url": "https://youtube.com/shorts/FH-Q96U7oBE",
+      "date": "2026-12-28",
+      "views": 2,
+      "likes": 0,
+      "shares": 0,
+      "saves": null,
+      "follows": 0
+    },
+    {
+      "platform": "youtube",
+      "title": "آرشیو شمارهٔ ۴ — توی آبادان برق بره",
+      "url": "https://youtube.com/shorts/j_vLfshF1DI",
+      "date": "2026-12-28",
+      "views": 948,
+      "likes": 1,
+      "shares": 0,
+      "saves": null,
+      "follows": 0
+    },
+    {
+      "platform": "instagram",
+      "title": "آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!",
+      "url": "https://www.instagram.com/reel/DhdXDsYiE8P/",
+      "date": "2026-12-27",
+      "views": 6014,
+      "likes": 68,
+      "shares": 106,
+      "saves": 28,
+      "follows": 0
+    },
+    {
+      "platform": "youtube",
+      "title": "آلرژی‌ها وقتی دعا می‌کنن آخرش چی میگن؟ الهی آنتی‌هیست‌آمین!",
+      "url": "https://youtube.com/shorts/TSBwDGnd-E8",
+      "date": "2026-12-27",
+      "views": 2740,
+      "likes": 3,
+      "shares": 0,
+      "saves": null,
+      "follows": 1
+    },
+    {
+      "platform": "youtube",
+      "title": "Short آرشیو شمارهٔ ۲",
+      "url": "https://youtube.com/shorts/gR3KtQg60Ac",
+      "date": "2026-12-27",
+      "views": 1501,
+      "likes": 15,
+      "shares": 1,
+      "saves": null,
+      "follows": 1
+    },
+    {
+      "platform": "youtube",
+      "title": "چرا غذا میخوریم سیر میشیم ولی سیر میخوریم غذا نمیشیم؟",
+      "url": "https://youtube.com/shorts/ArlFh1Zf9hY",
+      "date": "2026-12-27",
+      "views": 8,
+      "likes": 0,
+      "shares": 0,
+      "saves": null,
+      "follows": 0
+    }
+  ],
   "queue": [
-    {"platform":"youtube","title":"آرشیو شمارهٔ ۳","scheduledAt":"2026-12-28T09:00:00+03:30","caption":null},
-    {"platform":"instagram","title":"نمکدون","scheduledAt":"2026-12-28T12:00:00+03:30","caption":"سر نمکدون سوراخه، ولی دلیلش اون چیزی نیست که تو فکر می‌کنی 👀🧂 تا آخر ببین، مغزت هنگ می‌کنه 😂 #جوک #خنده_دار #طنز #دیب_دمینی"},
-    {"platform":"youtube","title":"آرشیو شمارهٔ ۴","scheduledAt":"2026-12-28T19:00:00+03:30","caption":null},
-    {"platform":"instagram","title":"ماهی‌ها","scheduledAt":"2026-12-29T12:00:00+03:30","caption":"ماهی‌ها با هیچ‌کس دست نمیدن. هیچ‌کس. 🐟💀 میدونی چرا؟ بفرست برای اون رفیقت که همیشه دستش خیسه 😂 #جوک #خنده #میم #دیب_دمینی"},
-    {"platform":"instagram","title":"فیل","scheduledAt":"2026-12-30T12:00:00+03:30","caption":"یه فیل رفت بالای درخت… و دیگه هیچ‌وقت مثل قبل نشد 🐘🌳💀 جوابش رو حدس بزن، بعد ویدیو رو ببین 😂 #جوک_شوهرعمه_ای #خنده #طنز #دیب_دمینی"},
-    {"platform":"instagram","title":"سفره‌ماهی","scheduledAt":"2026-12-31T12:00:00+03:30","caption":"ماهی‌ها غذا خوردن، ولی یکی باید جمع کنه… کی؟ 🍽️🐟 آخر ویدیو معلوم میشه 😂 #جوک #خنده_دار #میم #دیب_دمینی"},
-    {"platform":"instagram","title":"مارها","scheduledAt":"2027-01-01T12:00:00+03:30","caption":"مارها هیچ‌وقت مسافرت نمیرن. یه دلیل خیلی غم‌انگیز داره 🐍💀 ببین چیه 😂 #جوک #طنز #خنده #دیب_دمینی"},
-    {"platform":"instagram","title":"خلال / سیب‌زمینی","scheduledAt":"2027-01-02T12:00:00+03:30","caption":"سیب‌زمینیا وقتی می‌خوان حلالیت بطلبن، یه جمله میگن که دلت می‌سوزه 🥔💀 تا آخر ببین 😂 #جوک #سیب_زمینی #خنده #دیب_دمینی"},
-    {"platform":"youtube","title":"۱۸۵ ویدیوی آرشیو دیگر — روزی ۲ Short + ریلز جدید همان روز","scheduledAt":null,"caption":null}]
+    {
+      "platform": "youtube",
+      "title": "آرشیو شمارهٔ ۶",
+      "scheduledAt": "2026-12-29T09:00:00+03:30",
+      "caption": null
+    },
+    {
+      "platform": "instagram",
+      "title": "ماهی‌ها",
+      "scheduledAt": "2026-12-29T12:00:00+03:30",
+      "caption": "ماهی‌ها با هیچ‌کس دست نمیدن. هیچ‌کس. 🐟💀 میدونی چرا؟ بفرست برای اون رفیقت که همیشه دستش خیسه 😂 🥔 فالو کن که جوک فردا رو از دست ندی #جوک #خنده #میم #دیب_دمینی"
+    },
+    {
+      "platform": "youtube",
+      "title": "آرشیو شمارهٔ ۷",
+      "scheduledAt": "2026-12-29T19:00:00+03:30",
+      "caption": null
+    },
+    {
+      "platform": "instagram",
+      "title": "فیل",
+      "scheduledAt": "2026-12-30T12:00:00+03:30",
+      "caption": "یه فیل رفت بالای درخت… و دیگه هیچ‌وقت مثل قبل نشد 🐘🌳💀 جوابش رو حدس بزن، بعد ویدیو رو ببین 😂 #جوک_شوهرعمه_ای #خنده #طنز #دیب_دمینی"
+    },
+    {
+      "platform": "instagram",
+      "title": "سفره‌ماهی",
+      "scheduledAt": "2026-12-31T12:00:00+03:30",
+      "caption": "ماهی‌ها غذا خوردن، ولی یکی باید جمع کنه… کی؟ 🍽️🐟 آخر ویدیو معلوم میشه 😂 #جوک #خنده_دار #میم #دیب_دمینی"
+    },
+    {
+      "platform": "instagram",
+      "title": "مارها",
+      "scheduledAt": "2027-01-01T12:00:00+03:30",
+      "caption": "مارها هیچ‌وقت مسافرت نمیرن. یه دلیل خیلی غم‌انگیز داره 🐍💀 ببین چیه 😂 #جوک #طنز #خنده #دیب_دمینی"
+    },
+    {
+      "platform": "instagram",
+      "title": "خلال / سیب‌زمینی",
+      "scheduledAt": "2027-01-02T12:00:00+03:30",
+      "caption": "سیب‌زمینیا وقتی می‌خوان حلالیت بطلبن، یه جمله میگن که دلت می‌سوزه 🥔💀 تا آخر ببین 😂 #جوک #سیب_زمینی #خنده #دیب_دمینی"
+    },
+    {
+      "platform": "youtube",
+      "title": "۱۸۳ ویدیوی آرشیو دیگر — روزی ۲ Short + ریلز جدید همان روز",
+      "scheduledAt": null,
+      "caption": null
+    }
+  ]
 };
 const fa = n => n==null ? "هنوز ثبت نشده" : Number(n).toLocaleString("fa-IR");
 const fa1 = n => Number(n).toLocaleString("fa-IR",{maximumFractionDigits:1});
